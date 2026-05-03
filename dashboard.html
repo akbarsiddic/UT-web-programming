@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SITTA UT - Dashboard</title>
+    <link rel="stylesheet" href="style/style.css" />
+  </head>
+  <body data-page="dashboard">
+    <div class="top-bar">
+      <span>Universitas Terbuka - Sistem Informasi Transaksi Bahan Ajar</span>
+      <span>helpdesk@sitta.ut.ac.id</span>
+    </div>
+    <header class="site-header">
+      <div class="brand">
+        <span class="brand__mark">SITTA</span>
+        <span class="brand__sub">UT-Daerah</span>
+      </div>
+      <nav class="top-nav">
+        <a href="dashboard.html" class="pill pill--active">Dashboard</a>
+        <a href="stok.html" class="pill">Informasi Bahan Ajar</a>
+        <a href="tracking.html" class="pill">Tracking Pengiriman</a>
+      </nav>
+      <div class="user-chip" id="user-chip">UPBJJ UT</div>
+    </header>
+
+    <main class="page">
+      <section class="hero-banner">
+        <div>
+          <p class="eyebrow">SELAMAT DATANG</p>
+          <h1 id="greeting-text">Selamat pagi</h1>
+          <p class="muted">
+            Pantau stok bahan ajar, proses pengiriman, dan laporan distribusi
+            dengan cepat.
+          </p>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-card">
+            <span class="stat-label">Status DO</span>
+            <strong>Aktif</strong>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Pengiriman</span>
+            <strong>2 on progress</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Menu Utama</h2>
+        <div class="card-grid">
+          <a class="menu-card" href="stok.html">
+            <div>
+              <h3>Informasi Bahan Ajar</h3>
+              <p>Daftar stok, kode barang, dan lokasi.</p>
+            </div>
+          </a>
+          <a class="menu-card" href="tracking.html">
+            <div>
+              <h3>Tracking Pengiriman</h3>
+              <p>Telusuri status pengiriman DO.</p>
+            </div>
+          </a>
+          <div class="menu-card">
+            <div>
+              <h3>Monitoring Progress DO</h3>
+              <p>Pantau DO aktif di seluruh wilayah.</p>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div>
+              <h3>Rekap Bahan Ajar</h3>
+              <p>Ringkasan kebutuhan bahan ajar.</p>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div>
+              <h3>Histori Transaksi</h3>
+              <p>Catatan permintaan dan distribusi.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Universitas Terbuka - Dashboard SITTA</span>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

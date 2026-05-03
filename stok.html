@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SITTA UT - Informasi Stok</title>
+    <link rel="stylesheet" href="style/style.css" />
+  </head>
+  <body data-page="stok">
+    <div class="top-bar">
+      <span>Universitas Terbuka - Sistem Informasi Transaksi Bahan Ajar</span>
+      <span>helpdesk@sitta.ut.ac.id</span>
+    </div>
+    <header class="site-header">
+      <div class="brand">
+        <span class="brand__mark">SITTA</span>
+        <span class="brand__sub">UT-Daerah</span>
+      </div>
+      <nav class="top-nav">
+        <a href="dashboard.html" class="pill">Dashboard</a>
+        <a href="stok.html" class="pill pill--active">Informasi Bahan Ajar</a>
+        <a href="tracking.html" class="pill">Tracking Pengiriman</a>
+      </nav>
+    </header>
+
+    <main class="page">
+      <section class="section">
+        <h1>Informasi Stok Bahan Ajar</h1>
+        <p class="muted">
+          Data stok bahan ajar ditampilkan dari data dummy `dataBahanAjar`.
+        </p>
+      </section>
+
+      <section class="section card">
+        <div class="table-header">
+          <h2>Daftar Stok</h2>
+          <button class="btn btn-secondary" id="add-row-toggle" type="button">
+            Tambah Stok
+          </button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Cover</th>
+                <th>Kode Lokasi</th>
+                <th>Kode Barang</th>
+                <th>Nama</th>
+                <th>Jenis</th>
+                <th>Edisi</th>
+                <th>Stok</th>
+              </tr>
+            </thead>
+            <tbody id="stok-table-body"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section card" id="add-row-section" hidden>
+        <h2>Tambah Stok Baru</h2>
+        <form id="stok-form" class="form-grid" novalidate>
+          <div class="form-field">
+            <label for="stok-lokasi">Kode Lokasi</label>
+            <input type="text" id="stok-lokasi" required />
+          </div>
+          <div class="form-field">
+            <label for="stok-kode">Kode Barang</label>
+            <input type="text" id="stok-kode" required />
+          </div>
+          <div class="form-field">
+            <label for="stok-nama">Nama Bahan Ajar</label>
+            <input type="text" id="stok-nama" required />
+          </div>
+          <div class="form-field">
+            <label for="stok-jenis">Jenis</label>
+            <input type="text" id="stok-jenis" required />
+          </div>
+          <div class="form-field">
+            <label for="stok-edisi">Edisi</label>
+            <input type="text" id="stok-edisi" required />
+          </div>
+          <div class="form-field">
+            <label for="stok-jumlah">Stok</label>
+            <input type="number" id="stok-jumlah" min="0" required />
+          </div>
+          <div class="form-field">
+            <label for="stok-cover">Cover (opsional)</label>
+            <input type="text" id="stok-cover" placeholder="img/nama_file.jpg" />
+          </div>
+          <p id="stok-alert" class="form-alert" aria-live="polite"></p>
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">
+              Simpan
+            </button>
+            <button class="btn btn-ghost" type="reset">Reset</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Universitas Terbuka - Stok SITTA</span>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

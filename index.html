@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SITTA UT - Login</title>
+    <link rel="stylesheet" href="style/style.css" />
+    <style>
+      body[data-page="login"] .login-note {
+        letter-spacing: 0.18em;
+      }
+    </style>
+  </head>
+  <body data-page="login">
+    <div class="top-bar">
+      <span>Universitas Terbuka - Sistem Informasi Transaksi Bahan Ajar</span>
+      <span>helpdesk@sitta.ut.ac.id</span>
+    </div>
+    <header class="site-header">
+      <div class="brand">
+        <span class="brand__mark">SITTA</span>
+        <span class="brand__sub">UT-Daerah</span>
+      </div>
+      <span class="pill">Sistem Bahan Ajar</span>
+    </header>
+
+    <main class="page page--split">
+      <section class="card hero">
+        <p class="eyebrow login-note">MASUK SISTEM</p>
+        <h1>
+          Kelola pemesanan bahan ajar secara terstruktur untuk seluruh wilayah
+          UT.
+        </h1>
+        <p class="muted">
+          Sistem ini mendukung monitoring stok, tracking pengiriman, dan laporan
+          distribusi bahan ajar.
+        </p>
+      </section>
+
+      <section class="card form-card">
+        <h2>Masuk ke dashboard</h2>
+        <p class="muted">Gunakan akun UPBJJ atau SITTA UT.</p>
+        <form id="login-form" class="form" novalidate>
+          <div class="form-field">
+            <label for="login-email">Email</label>
+            <input
+              type="email"
+              id="login-email"
+              name="email"
+              placeholder="nama@ut.ac.id"
+              required
+            />
+          </div>
+          <div class="form-field">
+            <label for="login-password">Password</label>
+            <input
+              type="password"
+              id="login-password"
+              name="password"
+              placeholder="Masukkan password"
+              required
+            />
+          </div>
+          <p id="login-helper" class="form-alert" aria-live="polite"></p>
+          <button class="btn btn-primary" type="submit">Login</button>
+          <div class="form-actions">
+            <button
+              class="btn btn-ghost"
+              type="button"
+              data-modal-target="modal-forgot"
+            >
+              Lupa Password
+            </button>
+            <button
+              class="btn btn-ghost"
+              type="button"
+              data-modal-target="modal-register"
+            >
+              Daftar
+            </button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Universitas Terbuka - SITTA Bahan Ajar</span>
+    </footer>
+
+    <div class="modal" id="modal-forgot" aria-hidden="true">
+      <div class="modal__overlay" data-modal-close></div>
+      <div class="modal__dialog" role="dialog" aria-modal="true">
+        <button class="modal__close" type="button" data-modal-close>
+          Tutup
+        </button>
+        <h3>Lupa Password</h3>
+        <p class="muted">
+          Hubungi admin SITTA atau masukkan email terdaftar untuk reset.
+        </p>
+        <div class="form-field">
+          <label for="forgot-email">Email terdaftar</label>
+          <input
+            type="email"
+            id="forgot-email"
+            placeholder="nama@ut.ac.id"
+          />
+        </div>
+        <button class="btn btn-secondary" type="button">Kirim Tautan</button>
+      </div>
+    </div>
+
+    <div class="modal" id="modal-register" aria-hidden="true">
+      <div class="modal__overlay" data-modal-close></div>
+      <div class="modal__dialog" role="dialog" aria-modal="true">
+        <button class="modal__close" type="button" data-modal-close>
+          Tutup
+        </button>
+        <h3>Daftar Akun</h3>
+        <p class="muted">
+          Pendaftaran akun dilakukan oleh admin UT. Silakan ajukan melalui
+          kontak resmi UPBJJ.
+        </p>
+        <div class="register-card">
+          <span class="register-title">Kontak Layanan</span>
+          <span>helpdesk@sitta.ut.ac.id</span>
+          <span>021-1234-5678</span>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

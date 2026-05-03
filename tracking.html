@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SITTA UT - Tracking Pengiriman</title>
+    <link rel="stylesheet" href="style/style.css" />
+  </head>
+  <body data-page="tracking">
+    <div class="top-bar">
+      <span>Universitas Terbuka - Sistem Informasi Transaksi Bahan Ajar</span>
+      <span>helpdesk@sitta.ut.ac.id</span>
+    </div>
+    <header class="site-header">
+      <div class="brand">
+        <span class="brand__mark">SITTA</span>
+        <span class="brand__sub">UT-Daerah</span>
+      </div>
+      <nav class="top-nav">
+        <a href="dashboard.html" class="pill">Dashboard</a>
+        <a href="stok.html" class="pill">Informasi Bahan Ajar</a>
+        <a href="tracking.html" class="pill pill--active">Tracking Pengiriman</a>
+      </nav>
+    </header>
+
+    <main class="page">
+      <section class="section">
+        <h1>Tracking Pengiriman</h1>
+        <p class="muted">
+          Masukkan nomor Delivery Order untuk melihat status pengiriman.
+        </p>
+        <form id="tracking-form" class="form-inline" novalidate>
+          <input
+            type="text"
+            id="tracking-input"
+            name="nomorDO"
+            placeholder="Contoh: 2023001234"
+            required
+          />
+          <button class="btn btn-primary" type="submit">Cari</button>
+        </form>
+        <p id="tracking-alert" class="form-alert" aria-live="polite"></p>
+      </section>
+
+      <section id="tracking-result" class="section card" hidden>
+        <div class="tracking-header">
+          <div>
+            <p class="eyebrow">DETAIL PENGIRIMAN</p>
+            <h2 id="tracking-name">Nama</h2>
+            <p class="muted" id="tracking-number">Nomor DO</p>
+          </div>
+          <span class="status-pill" id="tracking-status">Status</span>
+        </div>
+        <div class="tracking-grid">
+          <div>
+            <span class="label">Ekspedisi</span>
+            <strong id="tracking-ekspedisi">-</strong>
+          </div>
+          <div>
+            <span class="label">Tanggal Kirim</span>
+            <strong id="tracking-date">-</strong>
+          </div>
+          <div>
+            <span class="label">Jenis Paket</span>
+            <strong id="tracking-paket">-</strong>
+          </div>
+          <div>
+            <span class="label">Total Pembayaran</span>
+            <strong id="tracking-total">-</strong>
+          </div>
+        </div>
+        <div class="tracking-timeline">
+          <h3>Perjalanan Paket</h3>
+          <ul id="tracking-steps" class="timeline-list"></ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Universitas Terbuka - Tracking SITTA</span>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
